@@ -1,4 +1,4 @@
-### Welcome to the Wiki for Chaos Conductor!
+**Welcome to the Wiki for Chaos Conductor!**
 
 Please check the sidebar for the full list of contents.
 
