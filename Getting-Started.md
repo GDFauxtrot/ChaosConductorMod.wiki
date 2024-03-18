@@ -184,6 +184,16 @@ Barry:: I'm thinking about...
 - Tails:: Haha that's great! (what a weirdo!)
 ```
 
+They're pretty silly responses, but this example demonstrates how the player can be prompted to respond in conversations! This is called "[branching](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md#5-branching-the-flow)" in Ink, and alongside Knots and Diverts, make up the majority of what you'll be writing in your custom story. Once again, breaking this snippet down:
+
+  * The player's responses are listed in the form of indented bullet points, with brackets around the option text.
+  * Each decision leads into a single line of text from the player. This is by no means the only way of handling branching, but is one of the simplest.
+  * It appears that each response doesn't actually go anywhere, but instead lead to the same puzzled response from Tails. This is called a "gather", and is one option of finishing a branch. (It is also the easiest but least consequential, so try not to use too many of these, or else the player might start to think their decisions don't matter... because in these cases, they don't!)
+
+Now that you've gotten the grasp of writing characters, posing them in-game and applying expression portraits, and wrote a very basic branching path in Ink, you're very far along! You can now take all that you know and write scenes, form conversations with characters, and create branching narratives with the player's input. Woo!
+
+(Don't forget to save and export your Ink to JSON!)
+
 ## CUSTOM BACKGROUNDS
 
 You'll want to refer to ADDING ART ASSETS subsection on BACKGROUNDS as a prerequisite for this section - I promise it's not long!
