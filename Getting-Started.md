@@ -46,12 +46,12 @@ This will ensure that your custom Ink story will be formatted exactly the way th
 After this, you'll want to include a few special comments called "tags" underneath the ```INCLUDE``` line from before! These tags will be used by Chaos Conductor to populate information about your story in the Custom stories menu, as well as affect a few other things about your story (refer to the section INK TAGS for a full list of supported tags). An example listing of tags might look something like this:
 
 ```
-\# title: My First Mod
-\# author: gdfauxtrot
-\# version: 1.0.0
-\# description: My first mod!
-\# playername: Sonic
-\# modstart: Scene_MyFirstMod
+# title: My First Mod
+# author: gdfauxtrot
+# version: 1.0.0
+# description: My first mod!
+# playername: Sonic
+# modstart: Scene_MyFirstMod
 ```
 
 You won't have to fully complete these tags - the only required one will be the ```modstart``` which should match the name of the knot you're beginning your custom story with. If you're unfamiliar with the concept of "Knots" in Ink, refer to the guide listed in the GETTING STARTED section, but in short, you can think of these like "chapters" or "rooms" in your story.
