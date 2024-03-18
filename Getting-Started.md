@@ -138,7 +138,7 @@ Once you've gotten this far, you should at least try to export and load into you
   * If you do open the Customs menu and your custom story is not visible, then you have not placed your custom story in the "customs" folder, or you placed your "customs" folder in the wrong location.
   * If you're able to see and load your custom story, then congratulations on getting this far! Chaos Conductor is working, and your custom story was exported correctly. Make sure to play through it and ensure that your custom story is working as you intended it to.
 
-This .ink file we created above is a perfectly playable custom story, but if you attempt to try to play it in-game, you'll simply fade in to the Library scene in-game, see the title card "Title Shot!" appear and disappear, and the game simply fades out and ends. This is a great place to start, but you're probably wondering how to add characters and dialogue to your custom story? Follow along to the "Writing Custom Characters" section!
+This .ink file we created above is a perfectly playable custom story, but if you attempt to try to play it in-game, you'll simply fade in to the Library scene in-game, see the title card "Title Shot!" appear and disappear, and the game simply fades out and ends. This is a great place to start, but you're probably wondering how to add characters and dialogue to your custom story? Follow along to the "[Writing Custom Characters](#Writing-Custom-Characters)" section below!
 
 
 ## Writing Custom Characters
