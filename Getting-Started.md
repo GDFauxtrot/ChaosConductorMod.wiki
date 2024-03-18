@@ -33,7 +33,7 @@ For example: I created a custom story folder named "MyFirstMod" and placed it in
 
 ```
 C:\Users\Sonic\AppData\LocalLow\Sonic Social\The Murder of Sonic The Hedgehog\customs\MyFirstMod
-``
+```
 
 Now, from here, create a new **empty** Ink file using Inky. Take the file titled "Conductor-Core.ink" from your Chaos Conductor download, and place it in your custom stories folder. Then, write the following line at the top of your Ink file:
 
