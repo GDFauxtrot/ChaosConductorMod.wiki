@@ -1,4 +1,6 @@
-### NOTE This wiki is HEAVILY under development! I am going through and adding as much information as possible, but writing documentation takes time!
+### NOTE
+
+This wiki is **HEAVILY** under development! I am going through and adding as much information as possible, but writing documentation takes time! Some things might not make sense, as it is missing references to other things, or names of things might go unexplained entirely.
 
 Custom story development is very simple to get into! I will show you what you will need in order to get started, as well as provide a plethora of resources for development.
 
