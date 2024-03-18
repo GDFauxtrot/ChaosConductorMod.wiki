@@ -20,36 +20,126 @@ Once you have Inky and any other software you'd like to use ready to go, you can
 
 # Writing A Custom Story
 
-All of the work done for your custom story will be done in Inky. Make sure you're using the version of Inky provided in the GETTING STARTED section!
+All of the work done for your custom story will be done in Inky. Make sure you're using the version of Inky provided in the "[Software](#Software)" section!
 
-Firstly, create a new, empty Ink file using Inky. Take the included .ink file (TODO NAME) and place it in the same folder as the new Ink file you created, and write the following line at the top:
+I will be using this section to guide you through creating a Chaos Conductor custom story from scratch. If this is your first time making a custom story, you'll probably want to follow along!
+
+
+## Starting Off Your Story
+
+Start by creating a folder for your custom story. It's best to do so by navigating to the "customs" folder you copied from this mod's release contents, and creating a new folder with a unique name. Spaces and cases are okay, but take note that once you decide to share your custom story, this name must remain locked in place if you wish for save files to work properly! (It's best to use different folders for updated versions of custom stories to avoid crashes -- I haven't tested this stuff out yet very much!)
+
+For example: I created a custom story folder named "MyFirstMod" and placed it in the customs folder on my drive. The file path looks something like this:
 
 ```
-#include (TODO NAME).ink
+C:\Users\Sonic\AppData\LocalLow\Sonic Social\The Murder of Sonic The Hedgehog\customs\MyFirstMod
+``
+
+Now, from here, create a new **empty** Ink file using Inky. Take the file titled "Conductor-Core.ink" from your Chaos Conductor download, and place it in your custom stories folder. Then, write the following line at the top of your Ink file:
+
+```
+INCLUDE Conductor-Core.ink
 ```
 
 This will ensure that your custom Ink story will be formatted exactly the way the game expects it to. You won't have to do anything with this other Ink file! (In fact, refrain from making any changes to it! You'll never need to.)
 
-After this, you'll want to include a few special comments called "sections" underneath the ```#include``` from before! These sections will appear in the Custom stories menu, as well as affect a few other things about your story (refer to the section INK SECTIONS for a full list of supported sections). An example listing of sections might look something like this:
+After this, you'll want to include a few special comments called "tags" underneath the ```INCLUDE``` line from before! These tags will be used by Chaos Conductor to populate information about your story in the Custom stories menu, as well as affect a few other things about your story (refer to the section INK TAGS for a full list of supported tags). An example listing of tags might look something like this:
 
 ```
-//name: My Date With Amy Rose
-//author: Meeeeee
-//version: v1.0
-//customname: Karry
-//description: You go out on a surprise date with Amy Rose on a high-tech train! Though not everything goes according to plan... make sure Dr. Eggman doesn't mess up your date!
-//entrypoint: Custom_MyStartingKnot
+# title: My First Mod
+# author: gdfauxtrot
+# version: 1.0.0
+# description: My first mod!
+# playername: Sonic
+# modstart: Scene_MyFirstMod
 ```
 
-You won't have to fully complete these sections - the only required one will be the "entrypoint" which should match the name of the Knot you're beginning your custom story with. If you're unfamiliar with the concept of Knots in Ink, refer to the guide listed in the GETTING STARTED section, but in short, you can think of these like "chapters" or "rooms" in your story.
+You won't have to fully complete these tags - the only required one will be the ```modstart``` which should match the name of the knot you're beginning your custom story with. If you're unfamiliar with the concept of "Knots" in Ink, refer to the guide listed in the GETTING STARTED section, but in short, you can think of these like "chapters" or "rooms" in your story.
 
-Let's start by creating a Knot for the ```entrypoint`` we wrote before:
+Go ahead and save your .ink file in your folder - the name can be anything, but it's best practice to keep it simple. My advice is to simply make it the same as the folder name you created -- in this case, I'd call it ```MyFirstMod.ink```.
+
+
+## Your First Story Knot
+
+Let's start by creating a knot for the ```modstart`` we wrote before. The name of the entry for ```modstart``` should match exactly the name of your knot, like so:
 
 ```
-(TODO EMPTY KNOT)
+=== Scene_MyFirstMod ===
+# inherit_environment: Library
+
+>>>>ParseTags() # exit: allinstant
+
+-> DONE
 ```
 
-(TODO Create a back-and-forth of Tails and Amy in the train talking to each other - basically explain the entire demo story, how to make branching paths, variables)
+Note that I added a few more things after the knot declaration:
+
+  * ```# inherit_environment``` is a special tag made for the knot itself. It is a way for you to use the existing "Library" environment from the game.
+  * ```>>>>ParseTags()```, is a C# function call that accepts an argument in the form of a tag as the function to execute in the game -- in this case, it's calling some special parse function called ```exit```, and the method of exiting is ```allinstant```. More information can be found in the INK FUNCTIONS section!
+  * ```-> DONE``` marks the very end of your custom story. If you do not include this at the end of your custom story, the game will not properly conclude and return to the main menu! Note that it is not necessary to have this in your starting knot unless it is the only knot you write for your story, and you can have multiple DONE markers across your custom story if it contains multiple endings.
+
+The reason why the "ParseTags()" line is important is that it ensures that any characters on screen disappear the moment we enter this knot, as we wouldn't want any lingering characters sitting on screen when we get here. While it may not be entirely important to use this line for the start of your custom story, it's good practice to make sure your stage is cleared at the start of your knots.
+
+Now, let's keep going!
+
+We'll continue by kicking off a built-in music tune to play when we start off the story, and adding an establishing shot title card that displays during the fade-in transition, just like in-game:
+
+```
+~ emptyInventory()
+
+>>>>PlayMusic(diningcar1)
+
+>>>>EstablishingShot(Title Shot!)
+
+~ ALLOW_SAVE_LOAD = true
+```
+
+...okay, so while the PlayMusic and EstablishingShot C# functions are pretty straightforward, I wasn't entirely truthful on what I wanted to do here -- there are a few more lines to dive into a bit deeper to further our understanding.
+
+First off, the lines ```~ emptyInventory()``` and ```~ ALLOW_SAVE_LOAD = true``` use the squiggle symbol to denote evaluation in Ink. This also shows that there is a difference between functions written in Ink, and special functions written in C# by the developers. Think of Ink functions like the kinds of script functions *you* would be writing (minus a few special cases where the devs made theirs in Ink), and C# functions are the helper tools written for you to use by the devs that do some more complex things.
+
+Information about the Ink evaluation lines can be found here (TODO FILL THIS OUT), but the reasoning for these lines being here are simple:
+
+  * ```~ emptyInventory()``` will clear out all of the items in the player's inventory, except for one - an item simply named "menu". This function, while included in Conductor-Core.ink, cannot (and should not) be modified - I will need to return to this, but I'm sure there is a pretty good (read: hard-coded) reason why this item must remain in the player's inventory at all times.
+  * ```~ ALLOW_SAVE_LOAD``` is a special case Ink variable read by the game to determine when it should be possible for the player to save their game. Again, this will need some more exploring, but I believe this variable is toggled off when there are special case moments like flashback sequences, mini-games, long animations, and other key moments where loading the game would not work properly - use your best judgement and make sure to test out your own custom story with this variable turned on and off!
+
+Now that you have all of this information, let's return to what I've written in my own custom story so far! My custom story "MyFirstMod.ink" looks something like this:
+
+```
+INCLUDE Conductor-Core.ink
+
+# title: My First Mod
+# author: gdfauxtrot
+# version: 1.0.0
+# description: My first mod!
+# playername: Sonic
+# modstart: Scene_MyFirstMod
+
+
+=== Scene_MyFirstMod ===
+# inherit_environment: Library
+
+>>>>ParseTags() # exit: allinstant
+
+~ emptyInventory()
+
+>>>>PlayMusic(diningcar1)
+
+>>>>EstablishingShot(Title Shot!)
+
+~ ALLOW_SAVE_LOAD = true
+
+-> DONE
+```
+
+Once you've gotten this far, you should at least try to export and load into your custom story, even if there's not much to test. Navigate to "File -> Export to JSON..." in Inky, and export your Ink story with the same file name in the same location as your Ink file. Chaos Conductor cannot open .ink files on their own, but parses the JSON version instead! Now, there are a few outcomes while testing our custom story:
+
+  * If you're unable to see the Customs main menu option in-game, then you must have installed the mod incorrectly, or the game may have updated and broke something in this mod.
+  * If you do open the Customs menu and your custom story is not visible, then you have not placed your custom story in the "customs" folder, or you placed your "customs" folder in the wrong location.
+  * If you're able to see and load your custom story, then congratulations on getting this far! Chaos Conductor is working, and your custom story was exported correctly. Make sure to play through it and ensure that your custom story is working as you intended it to.
+
+This .ink file we created above is a perfectly playable custom story, but if you attempt to try to play it in-game, you'll simply fade in to the Library scene in-game, see the title card "Title Shot!" appear and disappear, and the game simply fades out and ends. This is a great place to start, but you're probably wondering how to add characters and dialogue to your custom story? Follow along to the "Writing Custom Characters" section!
+
 
 ## Writing Custom Characters
 
