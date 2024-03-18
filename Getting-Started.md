@@ -65,16 +65,16 @@ Let's start by creating a knot for the ```modstart`` we wrote before. The name o
 
 ```
 === Scene_MyFirstMod ===
-\# inherit_environment: Library
+# inherit_environment: Library
 
->>>>ParseTags() \# exit: allinstant
+>>>>ParseTags() # exit: allinstant
 
 -> DONE
 ```
 
 Note that I added a few more things after the knot declaration:
 
-  * ```\# inherit_environment``` is a special tag made for the knot itself. It is a way for you to use the existing "Library" environment from the game.
+  * ```# inherit_environment``` is a special tag made for the knot itself. It is a way for you to use the existing "Library" environment from the game.
   * ```>>>>ParseTags()```, is a C# function call that accepts an argument in the form of a tag as the function to execute in the game -- in this case, it's calling some special parse function called ```exit```, and the method of exiting is ```allinstant```. More information can be found in the INK FUNCTIONS section!
   * ```-> DONE``` marks the very end of your custom story. If you do not include this at the end of your custom story, the game will not properly conclude and return to the main menu! Note that it is not necessary to have this in your starting knot unless it is the only knot you write for your story, and you can have multiple DONE markers across your custom story if it contains multiple endings.
 
@@ -108,16 +108,16 @@ Now that you have all of this information, let's return to what I've written in 
 ```
 INCLUDE Conductor-Core.ink
 
-\# title: My First Mod
-\# author: gdfauxtrot
-\# version: 1.0.0
-\# description: My first mod!
-\# playername: Sonic
-\# modstart: Scene_MyFirstMod
+# title: My First Mod
+# author: gdfauxtrot
+# version: 1.0.0
+# description: My first mod!
+# playername: Sonic
+# modstart: Scene_MyFirstMod
 
 
 === Scene_MyFirstMod ===
-\# inherit_environment: Library
+# inherit_environment: Library
 
 >>>>ParseTags() # exit: allinstant
 
