@@ -61,7 +61,7 @@ Go ahead and save your .ink file in your folder - the name can be anything, but 
 
 ## Your First Story Knot
 
-Let's start by creating a knot for the ```modstart`` we wrote before. The name of the entry for ```modstart``` should match exactly the name of your knot, like so:
+Let's start by creating a knot for the ```modstart``` we wrote before. The name of the entry for ```modstart``` should match exactly the name of your knot, like so:
 
 ```
 === Scene_MyFirstMod ===
