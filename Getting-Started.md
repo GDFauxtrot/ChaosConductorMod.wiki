@@ -5,47 +5,6 @@ This wiki is **HEAVILY** under development! I am going through and adding as muc
 Custom story development is very simple to get into! I will show you what you will need in order to get started, as well as provide a plethora of resources for development.
 
 
-# Writing A Custom Story
-
-All of the work done for your custom story will be primarily done in the software Inky. Make sure you're using the version of Inky provided in the "[Software](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Software)" section!
-
-I will be using this section to guide you through creating a Chaos Conductor custom story from scratch. If this is your first time making a custom story, you'll probably want to follow along!
-
-
-## Starting Off Your Story
-
-Start by creating a folder for your custom story. It's best to do so by navigating to the "customs" folder you copied from this mod's release contents, and creating a new folder with a unique name. Spaces and cases are okay, but take note that once you decide to share your custom story, this name must remain locked in place if you wish for save files to work properly! (It's best to use different folders for updated versions of custom stories to avoid crashes -- I haven't tested this stuff out yet very much!)
-
-For example: I created a custom story folder named "MyFirstMod" and placed it in the customs folder on my drive. The file path looks something like this:
-
-```
-C:\Users\Sonic\AppData\LocalLow\Sonic Social\The Murder of Sonic The Hedgehog\customs\MyFirstMod
-```
-
-Now, from here, create a new **empty** Ink file using Inky. Take the file titled "Conductor-Core.ink" from your Chaos Conductor download, and place it in your custom stories folder. Then, write the following line at the top of your Ink file:
-
-```
-INCLUDE Conductor-Core.ink
-```
-
-This will ensure that your custom Ink story will be formatted exactly the way the game expects it to. You won't have to do anything with this other Ink file! (In fact, refrain from making any changes to it! You'll never need to.)
-
-After this, you'll want to include a few special comments called "tags" underneath the ```INCLUDE``` line from before! These tags will be used by Chaos Conductor to populate information about your story in the Custom stories menu, as well as affect a few other things about your story (refer to the section INK TAGS for a full list of supported tags). An example listing of tags might look something like this:
-
-```
-# title: My First Mod
-# author: gdfauxtrot
-# version: 1.0.0
-# description: My first mod!
-# playername: Sonic
-# modstart: Scene_MyFirstMod
-```
-
-You won't have to fully complete these tags - the only required one will be the ```modstart``` which should match the name of the knot you're beginning your custom story with. If you're unfamiliar with the concept of "Knots" in Ink, refer to the guide listed in the GETTING STARTED section, but in short, you can think of these like "chapters" or "rooms" in your story.
-
-Go ahead and save your .ink file in your folder - the name can be anything, but it's best practice to keep it simple. My advice is to simply make it the same as the folder name you created -- in this case, I'd call it ```MyFirstMod.ink```.
-
-
 ## Your First Story Knot
 
 Let's start by creating a knot for the ```modstart``` we wrote before. The name of the entry for ```modstart``` should match exactly the name of your knot, like so:
