@@ -1,2 +1,2 @@
 ***
-_Chaos Conductor - a mod by GDFauxtrot_
+_[Chaos Conductor](https://github.com/GDFauxtrot/ChaosConductorMod/) - a mod by GDFauxtrot_
