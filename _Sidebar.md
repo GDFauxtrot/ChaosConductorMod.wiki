@@ -3,7 +3,6 @@
 [Home Page](https://github.com/GDFauxtrot/ChaosConductorMod/wiki)
 
 Writing Custom Stories:
-  * [Getting Started](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started)
   * [Software](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Software)
   * [Writing Your First Custom Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-Your-First-Custom-Story)
     * [Starting Off Your Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Starting-Off-Your-Story)
