@@ -182,24 +182,67 @@ Barry:: I'm thinking about...
         Barry:: ...how cool these modding tools are!
         
 - Tails:: Haha that's great! (what a weirdo!)
+>>>>FadeToBlack(3)
 ```
 
 They're pretty silly responses, but this example demonstrates how the player can be prompted to respond in conversations! This is called "[branching](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md#5-branching-the-flow)" in Ink, and alongside Knots and Diverts, make up the majority of what you'll be writing in your custom story. Once again, breaking this snippet down:
 
-  * The player's responses are listed in the form of indented bullet points, with brackets around the option text.
-  * Each decision leads into a single line of text from the player. This is by no means the only way of handling branching, but is one of the simplest.
-  * It appears that each response doesn't actually go anywhere, but instead lead to the same puzzled response from Tails. This is called a "gather", and is one option of finishing a branch. (It is also the easiest but least consequential, so try not to use too many of these, or else the player might start to think their decisions don't matter... because in these cases, they don't!)
+  * The player's responses are listed in the form of indented bullet points, with brackets around the option text. This is the text that shows up on the option.
+  * Each decision leads into a single line of text from the player. This is by no means the only way of handling branching, but is one of the simplest. Common ways of utilizing branches is by either bunching all of the dialogue into that response (ie. a short branching path), utilizing a divert (->) to send the player to another knot, or using a variable to mark that the player chose a certain option with the intent of checking that variable later.
+  * It appears that each response in this example doesn't actually go anywhere, but instead lead to the same puzzled response from Tails at the end. The line starting with a dash (-) is called a "gather", and is one option of finishing a branch. (It is also the easiest to make but also the least consequential - try to give your branches some reason for being there!)
+  * The last line ```FadeToBlack``` is a C# function that fades the screen to black, with a 3-second timer as the duration.
 
-Now that you've gotten the grasp of writing characters, posing them in-game and applying expression portraits, and wrote a very basic branching path in Ink, you're very far along! You can now take all that you know and write scenes, form conversations with characters, and create branching narratives with the player's input. Woo!
 
-(Don't forget to save and export your Ink to JSON!)
+## Conclusion
 
-## CUSTOM BACKGROUNDS
+Now that we've exhaustively covered all of this information, we're left with an Ink file that should look something like this:
 
-You'll want to refer to ADDING ART ASSETS subsection on BACKGROUNDS as a prerequisite for this section - I promise it's not long!
+```
+INCLUDE Conductor-Core.ink
+
+# title: My First Mod
+# author: gdfauxtrot
+# version: 1.0.0
+# description: My first mod!
+# playername: Sonic
+# modstart: Scene_MyFirstMod
+
+
+=== Scene_MyFirstMod ===
+# inherit_environment: Library
+
+>>>>ParseTags() # exit: allinstant
+
+~ emptyInventory()
+
+>>>>PlayMusic(diningcar1)
+
+>>>>EstablishingShot(Title Shot!)
+
+~ ALLOW_SAVE_LOAD = true
+
+Tails:: This is a test scene! #stage:left #face:right #expression:supportive #animatein
+Amy:: The possibilities are endless! #stage:right #face:left #expression:happy #animatein
+Tails:: What are you thinking, {PLAYER_NAME}? #expression:explaining
+Barry:: <style=Thought>I can express my thoughts like this...</style>
+Barry:: <style=Thought>...and show key items</style> <style=CarName>like this!</style>
+Barry:: I'm thinking about...
+
+    *   [thos beans]
+        Barry:: them mofuckin beans, yo.
+    *   [How cool this is!]
+        Barry:: ...how cool these modding tools are!
+        
+- Tails:: Haha that's great! (what a weirdo!)
+>>>>FadeToBlack(3)
+-> DONE
+```
+
+Feel free to copy-paste this snippet to use as a jumping off point for your own custom story! Now that we've covered all of this, you're ready to write your own characters, pose them in-game and apply expressions, and create branching narratives using Ink's many features. 
+
+Remember: Don't forget to save often, and export your Ink to JSON before testing!
 
 # Adding Custom Characters
-
 
 Once you've created your custom character portraits and they're properly sized, you'll be able to reference them in your Ink story just like the built-in characters, no extra steps added!
 
@@ -208,5 +251,9 @@ Double-check and make sure in your custom story folder, you've created the chara
 ```
 (TODO CREATE CUSTOM CHARACTER DIALOGUE)
 ```
+
+## CUSTOM BACKGROUNDS
+
+You'll want to refer to ADDING ART ASSETS subsection on BACKGROUNDS as a prerequisite for this section - I promise it's not long!
 
 ## ADDING AUDIO ASSETS
