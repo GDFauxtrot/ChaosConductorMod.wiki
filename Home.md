@@ -2,7 +2,7 @@
 
 Please check the sidebar for the full list of contents.
 
-If you wish to learn more about making custom stories with Chaos Conductor, start by following the guide for "[Writing Your First Custom Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-Your-First-Custom-Story)". This guide will contain all of the information necessary to write your own dialogue, how to use character portraits and expressions, and create branching narratives. There is even some supplemental information about how to insert your own audio and image assets into the game!
+If you wish to learn more about making custom stories with Chaos Conductor, start by following the guide for [Writing Your First Custom Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-Your-First-Custom-Story). This guide will contain all of the information necessary to write your own dialogue, how to use character portraits and expressions, and create branching narratives. There is even some supplemental information about how to insert your own audio and image assets into the game!
 
 For more straightforward documentation, head to the [Documentation](./Documentation) section. This section contains lists of asset names, functions across Ink and C#, Ink variables, and anything else that should be, well... documented.
 
