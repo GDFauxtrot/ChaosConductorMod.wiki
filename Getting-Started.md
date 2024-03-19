@@ -171,7 +171,10 @@ Let's break down this snippet:
 
 All in all, these 5 lines convey much more than simple character dialogue, but Ink allows you to do so much in an easily-readable format, and the game contains some extra tooling to allow for even further customization!
 
-Let's continue by prompting the player to choose their response to Tails:
+
+## Writing Story Branches
+
+Let's continue our example from before by prompting the player to choose their response to Tails:
 
 ```
 Barry:: I'm thinking about...
