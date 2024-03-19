@@ -7,7 +7,7 @@ Custom story development is very simple to get into! I will show you what you wi
 
 # Writing A Custom Story
 
-All of the work done for your custom story will be done in Inky. Make sure you're using the version of Inky provided in the "[Software](#Software)" section!
+All of the work done for your custom story will be primarily done in the software Inky. Make sure you're using the version of Inky provided in the "[Software](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Software)" section!
 
 I will be using this section to guide you through creating a Chaos Conductor custom story from scratch. If this is your first time making a custom story, you'll probably want to follow along!
 
