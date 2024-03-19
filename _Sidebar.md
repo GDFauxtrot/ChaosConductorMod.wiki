@@ -1,1 +1,1 @@
-Test
+  * [Home](https://github.com/GDFauxtrot/ChaosConductorMod/wiki)
