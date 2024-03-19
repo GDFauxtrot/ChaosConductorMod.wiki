@@ -9,7 +9,7 @@ Writing Custom Stories:
     * [Starting Off Your Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Starting-Off-Your-Story)
     * [Your First Story Knot](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Your-First-Story-Knot)
     * [Writing With Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-With-Characters)
-    * [Writing Story Branches](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started#Writing-Story-Branches)
+    * [Writing Story Branches](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-Story-Branches)
     * [Conclusion](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started#Conclusion)
   * [Documentation](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Documentation)
 
