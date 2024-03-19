@@ -1,6 +1,6 @@
-Chaos Conductor Wiki
+**Chaos Conductor Wiki**
 
-[Home](https://github.com/GDFauxtrot/ChaosConductorMod/wiki)
+[Home Page](https://github.com/GDFauxtrot/ChaosConductorMod/wiki)
 
 Writing Custom Stories:
   * [Getting Started](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started)
