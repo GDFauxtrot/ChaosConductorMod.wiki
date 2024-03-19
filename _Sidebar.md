@@ -6,7 +6,7 @@ Writing Custom Stories:
   * [Getting Started](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started)
   * [Software](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Software)
   * [Writing Your First Custom Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-Your-First-Custom-Story)
-    * [Starting Off Your Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started#Starting-Off-Your-Story)
+    * [Starting Off Your Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Starting-Off-Your-Story)
     * [Your First Story Knot](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started#Your-First-Story-Knot)
     * [Writing With Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started#Writing-With-Characters)
     * [Writing Story Branches](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Getting-Started#Writing-Story-Branches)
