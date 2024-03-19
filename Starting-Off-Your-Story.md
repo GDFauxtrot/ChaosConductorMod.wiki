@@ -29,7 +29,7 @@ After this, you'll want to include a few special lines of Ink, called "Tags", un
 # modstart: Scene_MyFirstMod
 ```
 
-You don't have to include all of these tags - the only required one is the ```modstart``` line, which should match the name of the knot you're beginning your custom story with. If you're unfamiliar with the concept of "Knots" in Ink, refer to the guide listed in the GETTING STARTED section, but in short, you can think of these like "chapters" or "rooms" in your story.
+You don't have to include all of these tags - the only required one is the ```modstart``` line, which should match the name of the knot you're beginning your custom story with. If you're unfamiliar with the concept of "Knots" in Ink, [refer to this guide](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md) for Ink terminology and features, but in short, you can think of these like "chapters" or "rooms" in your story, or they can also be used as branching paths for dialogue.
 
 Go ahead and save your Ink file in the folder you created. (Remember to save often!) The file name can be anything, but it's best practice to keep it simple. My advice is to simply make it the same as the folder name you created -- in this case, I'd call it "MyFirstMod.ink".
 
