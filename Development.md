@@ -1,0 +1,3 @@
+Page is in development!
+
+There's a lot to say about setting up a development environment for Chaos Conductor that I'd like to sit down soon and hammer out. Most of it involves using AssetRipper to create an editor environment with the game's correct Unity version. The game cannot really be played in the editor without a lot of extra (needless imo) work, and some stuff is kinda broken on initial load, but it should be pretty simple to clear up with a bit of Unity intuition.
