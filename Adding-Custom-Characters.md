@@ -1,4 +1,4 @@
-In order to add custom characters to your game, you will first need to follow the guide for "Creating Your Own Custom Story" up to the "Writing Your First Knot" section. (tl;dr you will just need a custom story folder in the "customs" folder you placed from your Chaos Conductor download!)
+In order to add custom characters to your game, you will first need to follow the guide for "[Starting Off Your Story](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Starting-Off-Your-Story)" up to the "[Writing Your First Knot](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Starting-Off-Your-Story)" section. (tl;dr you will just need a custom story folder in the "customs" folder you placed from your Chaos Conductor download!)
 
 ***
 
