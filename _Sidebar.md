@@ -13,6 +13,12 @@ Writing Custom Stories:
   * [Adding Custom Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Characters)
   * [Adding Custom Environments](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Environments)
   * [Documentation](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Documentation)
+    * Ink Tags & Variables
+    * Ink & C# Functions
+    * Character Portraits
+    * Environments
+    * SFX & Music
+    * Inventory Items
 
 Mod Development:
   * [Development](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Development)
