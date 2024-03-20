@@ -1,4 +1,4 @@
-**NOTE:** If you're looking to insert *your own* custom characters, you'll want to refer to "Adding Custom Characters" as a prerequisite for this section - I promise it's not long!
+**NOTE:** If you're looking to insert *your own* custom characters, you'll want to refer to "[Adding Custom Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Characters/)" as a prerequisite for this section - I promise it's not very long!
 
 Let's continue using the ```MyFirstMod``` example we started from earlier.
 
