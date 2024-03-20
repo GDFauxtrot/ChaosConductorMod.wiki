@@ -10,6 +10,7 @@ Writing Custom Stories:
     * [Writing With Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-With-Characters)
     * [Writing Story Branches](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-Story-Branches)
     * [Conclusion](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Conclusion)
+  * [Adding Custom Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Characters)
   * [Documentation](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Documentation)
 
 Mod Development:
