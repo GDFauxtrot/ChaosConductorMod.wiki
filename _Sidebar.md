@@ -11,6 +11,7 @@ Writing Custom Stories:
     * [Writing Story Branches](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Writing-Story-Branches)
     * [Conclusion](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Conclusion)
   * [Adding Custom Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Characters)
+  * [Adding Custom Environments](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Environments)
   * [Documentation](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Documentation)
 
 Mod Development:
