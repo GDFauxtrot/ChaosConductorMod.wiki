@@ -68,4 +68,4 @@ knuckles-determined.png
 
 A full list of in-game character names and expressions are listed in the Documentation!! (TODO ADD THIS)
 
-(Also -- you may *add* portraits to in-game characters with this method, but by simply making sure your expressions don't match any of theirs!)
+(Also -- you may *add* new expressions to in-game characters with this method, but by simply making sure your expression names don't match any of theirs!)
