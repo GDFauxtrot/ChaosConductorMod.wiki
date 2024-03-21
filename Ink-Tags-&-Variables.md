@@ -23,9 +23,11 @@ POETRY_CURTAINS_ACTIVE           | bool   | Enables the delightful Chao curtains
 
 ## Inventory
 
+See the section Managing Inventory (TODO WRITE THIS SECTION) for more information on the in-game inventory, as well as how to make your own Inventory items.
+
 Variable Name                    | Type   | Usage
 ---------------------------------|--------|--------
-Inventory                        | LIST   | The LIST of Inventory items in the game. (See Managing Inventory for more information)
+Inventory                        | LIST   | The LIST of built-in Inventory items in the game
 INVENTORY_SELECTED_ITEM          | string | The Inventory item name last selected in the UI
 
 
@@ -37,10 +39,17 @@ ArcadeMachineIsBroken            | bool   | Tracks whether or not the arcade mac
 TAILS_HAS_TICKET                 | bool   | Tracks whether or not Tails is seen holding a ticket in the opening sequence
 NAPKIN_HOLDER_HAS_TICKET         | bool   | Tracks whether or not a ticket is seen sitting inside the napkin holder in the opening sequence
 PrintedImage                     | string | Can be either "SONIC_ROWING" or "SONIC_SINGING". Used when the player uses the printer to print out one of two possible images of Sonic (and who wouldn't?)
-CONDUCTOR_CAR_TRASHCAN_CLICKABLE | bool   | Used to set whether or not the trash can in the Conductor's Room is interactable
+CONDUCTOR_CAR_TRASHCAN_CLICKABLE | bool   | Used to set whether or not the trash can in the Conductor's car is interactable
 WardrobeOpen                     | bool   | Tracks whether the wardrobe closet in the Lounge is open or closed
 SafeDoorOpen                     | bool   | Tracks whether the safe room door during Rouge's heist is open or closed
 SafeEggStolen                    | bool   | Tracks whether the egg inside the safe room during Rouge's heist is visible or not
+ClosetDoorIsBlocked              | bool   | Tracks whether the shelf inside the Closet is blocking the exit door or not
+LibraryDoorUnlocked              | bool   | Tracks whether the Library door to the Casino is locked or unlocked
+FoundPassage                     | bool   | Tracks whether the secret passage in the Lounge wardrobe to the Library is accessible or not
+IsLoungeExitOpen                 | bool   | Tracks whether the Lounge door to the Conductor's car is accessible or not
+IN_LOCKDOWN                      | bool   | Controls the background image in the Conductor's car to be the "lockdown" background or not
+LOCKDOWN_DINING_DOOR_OPEN        | bool   | Tracks where the door in the Dining room during lockdown is open or barred shut
+SCREENS_IN_LOCKDOWN_MODE         | bool   | Controls the screens in the Dining room whether they show the Eggman lockdown graphic or not
 
 
 ## Unused Variables
@@ -50,12 +59,3 @@ These are Ink variables that are unused in-game, either on accident or because t
 Variable Name                    | Type   | Usage
 ---------------------------------|--------|--------
 knucklesAngry                    | bool   | Knuckles angy? (Bool test)
-
-
-ClosetDoorIsBlocked
-LibraryDoorUnlocked
-FoundPassage
-IsLoungeExitOpen
-LOCKDOWN_DINING_DOOR_OPEN
-SCREEN_IN_LOCKDOWN_MODE
-IN_LOCKDOWN
