@@ -2,22 +2,21 @@ This is a comprehensive list of character names and expressions in the game. All
 
 ### Table of Contents (alphabetical)
 
-Character                              |
----------------------------------------|
-[Amy](#Amy)                            |
-[(Train) Arm](<#Train-Arm>)
-<a href="#(Train)%20Arm">(Train) Arm</a> |
-[Blaze](#Blaze)                        |
-[Conductor](#Conductor)                |
-[Eggman](#Eggman)                      |
-[Espio](#Espio)                        |
-[Knuckles](#Knuckles)                  |
-[NamelessMC/Barry](#NamelessMC)        |
-[Rouge](#Rouge)                        |
-[Shadow](#Shadow)                      |
-[Sonic](#Sonic)                        |
-[Tails](#Tails)                        |
-[Vector](#Vector)                      |
+Character                       |
+--------------------------------|
+[Amy](#Amy)                     |
+[(Train) Arm](<#Train-Arm>)     |
+[Blaze](#Blaze)                 |
+[Conductor](#Conductor)         |
+[Eggman](#Eggman)               |
+[Espio](#Espio)                 |
+[Knuckles](#Knuckles)           |
+[NamelessMC/Barry](#NamelessMC) |
+[Rouge](#Rouge)                 |
+[Shadow](#Shadow)               |
+[Sonic](#Sonic)                 |
+[Tails](#Tails)                 |
+[Vector](#Vector)               |
 
 
 ***
