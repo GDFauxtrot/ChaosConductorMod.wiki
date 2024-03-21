@@ -12,6 +12,7 @@ Writing Custom Stories:
     * [Conclusion](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Conclusion)
   * [Adding Custom Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Characters)
   * [Adding Custom Environments](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Environments)
+  * Adding Custom Audio
   * [Documentation](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Documentation)
     * Ink Tags & Variables
     * [Ink & C# Functions](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Ink-&-C%23-Functions)
