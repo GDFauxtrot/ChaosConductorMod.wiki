@@ -40,6 +40,7 @@ PrintedImage                     | string | Can be either "SONIC_ROWING" or "SON
 CONDUCTOR_CAR_TRASHCAN_CLICKABLE | bool   | Used to set whether or not the trash can in the Conductor's Room is interactable
 WardrobeOpen                     | bool   | Tracks whether the wardrobe closet in the Lounge is open or closed
 SafeDoorOpen                     | bool   | Tracks whether the safe room door during Rouge's heist is open or closed
+SafeEggStolen                    | bool   | Tracks whether the egg inside the safe room during Rouge's heist is visible or not
 
 
 ## Unused Variables
@@ -55,7 +56,6 @@ ClosetDoorIsBlocked
 LibraryDoorUnlocked
 FoundPassage
 IsLoungeExitOpen
-SafeEggStolen
 LOCKDOWN_DINING_DOOR_OPEN
 SCREEN_IN_LOCKDOWN_MODE
 IN_LOCKDOWN
