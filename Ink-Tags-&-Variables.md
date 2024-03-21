@@ -38,7 +38,7 @@ Variable Name                    | Type   | Usage
 ArcadeMachineIsBroken            | bool   | Tracks whether or not the arcade machine in the Saloon is busted
 TAILS_HAS_TICKET                 | bool   | Tracks whether or not Tails is seen holding a ticket in the opening sequence
 NAPKIN_HOLDER_HAS_TICKET         | bool   | Tracks whether or not a ticket is seen sitting inside the napkin holder in the opening sequence
-PrintedImage                     | string | Can be either "SONIC_ROWING" or "SONIC_SINGING". Used when the player uses the printer to print out one of two possible images of Sonic (and who wouldn't?)
+PrintedImage                     | string | Can be either "SONIC_ROWING" or "SONIC_SINGING". Used when the player uses the printer to print out one of two possible images of Sonic (and who wouldn't want to do the same?)
 CONDUCTOR_CAR_TRASHCAN_CLICKABLE | bool   | Used to set whether or not the trash can in the Conductor's car is interactable
 WardrobeOpen                     | bool   | Tracks whether the wardrobe closet in the Lounge is open or closed
 SafeDoorOpen                     | bool   | Tracks whether the safe room door during Rouge's heist is open or closed
