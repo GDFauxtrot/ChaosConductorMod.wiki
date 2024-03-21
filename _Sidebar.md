@@ -17,7 +17,7 @@ Writing Custom Stories:
     * [Ink Tags & Variables](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Ink-Tags-&-Variables)
     * [Ink & C# Functions](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Ink-&-C%23-Functions)
     * [Character Portraits](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Character-Portraits)
-    * Environments
+    * [Environments](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Environments)
     * SFX & Music
     * Inventory Items
     * Text Styling
