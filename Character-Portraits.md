@@ -5,7 +5,7 @@ This is a comprehensive list of character names and expressions in the game. All
 Character                              |
 ---------------------------------------|
 [Amy](#Amy)                            |
-<a href="#(Train) Arm">(Train) Arm</a> |
+<a href="#(Train)%20Arm">(Train) Arm</a> |
 [Blaze](#Blaze)                        |
 [Conductor](#Conductor)                |
 [Eggman](#Eggman)                      |
