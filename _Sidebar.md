@@ -20,7 +20,7 @@ Writing Custom Stories:
     * [Environments](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Environments)
     * SFX & Music
     * Inventory Items
-    * Text Styling
+    * (Text Styling](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Text-Styling)
 
 Mod Development:
   * [Development](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Development)
