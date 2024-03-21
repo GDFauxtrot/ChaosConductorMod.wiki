@@ -9,7 +9,7 @@ Some of these variables are one-off and very specific - you may never need (or w
 
 Variable Name                    | Type   | Usage
 ---------------------------------|--------|--------
-PLAYER_NAME                      | string | The player's name (don't set in Ink! Use #forcedname or let player set it themselves!)
+PLAYER_NAME                      | string | The player's name (don't set in Ink! Use "# playername" or let player set it themselves!)
 ALLOW_SAVE_LOAD                  | bool   | Toggle true/false to enable or disable saving
 
 
