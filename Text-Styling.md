@@ -8,6 +8,8 @@ This is a line of text. <style=CarName>This text is red!</style> <style=Robot>TH
 
 If we were to write this line in-game, there would be three stylings of text: one as normal conversation text, one in bright red and bold (used for car names, as the name implies), and one in a unique monospace font for a "robot" effect.
 
+If no style is specified, the default dialogue style "Normal" is used.
+
 A full list of these styles are as follows:
 
 Style Name                     | Preview
