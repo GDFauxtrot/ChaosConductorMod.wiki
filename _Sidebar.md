@@ -12,6 +12,7 @@ Writing Custom Stories:
     * [Conclusion](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Conclusion)
   * [Adding Custom Characters](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Characters)
   * [Adding Custom Environments](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Adding-Custom-Environments)
+  * [Managing Inventory](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Managing-Inventory)
   * Adding Custom Audio
   * [Documentation](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Documentation)
     * [Ink Tags & Variables](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Ink-Tags-&-Variables)
@@ -19,7 +20,7 @@ Writing Custom Stories:
     * [Character Portraits](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Character-Portraits)
     * [Environments](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Environments)
     * SFX & Music
-    * Inventory Items
+    * [Inventory Items](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Inventory-Items)
     * [Text Styling](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Text-Styling)
 
 Mod Development:
