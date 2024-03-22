@@ -23,7 +23,7 @@ And, you would check if the player was holding Amy's Hammer like this:
 }
 ```
 
-There are a lot of inventory items unique to the built-in story, which is why you may want to figure out how to add inventory items of your own...
+There are a lot of [inventory items](https://github.com/GDFauxtrot/ChaosConductorMod/wiki/Inventory-Items) unique to the built-in story, which is why you may want to figure out how to add inventory items of your own...
 
 
 # Adding New Inventory Items
