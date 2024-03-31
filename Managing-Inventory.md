@@ -57,7 +57,7 @@ INCLUDE Conductor-Core.ink
 LIST CustomInventory = chilidog, ring
 
 # customitem_chilidog_name: Chili Dog
-# customitem_aaaa_description: A tasty treat! Hey, didn't Sonic want one?
+# customitem_chilidog_description: A tasty treat! Hey, didn't Sonic want one?
 
 # customitem_ring_name: Ring
 # customitem_ring_description: Everyone seems to carry at least one!
