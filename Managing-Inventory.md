@@ -100,4 +100,8 @@ With this, you should be done! You can now give your player custom inventory ite
 ~ removeItem(chilidog)
 ```
 
+If you're familiar with Ink, you might be asking... how does this work? ```getItem``` and ```removeItem``` alters the main Inventory list and we didn't define these items in that list. Additionally, we can't change the Inventory definition after it's been defined. This should not be possible to do in Ink!
+
+The way the ```CustomInventory``` interacts with Inventory is actually simple: upon loading the main story's Ink and our own custom Ink, Chaos Conductor looks for the ```CustomInventory``` list and adds each entry into the original Inventory's listDef, assigning new enum values to them as well that don't collide with the originals. Then, the combined Ink file is loaded up into the system and executed. When we use ```getItem``` and ```removeItem```, the names passed in will refer to the new custom entries we injected into Inventory!
+
 One last thing to note: *Inventory items do not have a quantity!* You can either carry something, or not. If you wanted to signify carrying multiple of an item, you will have to be really creative in Ink and create custom inventory items that represent quantities of an item, and carefully manage how to add and subtract those items. (I would recommend tracking a variable for quantity of an item, and creating a function to "update" the quantity item: if player has 1 rock, give them "rock". if player has 2 rocks, remove all rocks and give them "2rocks". if player has 3 rocks, remove all rocks and give them "3rocks"... and so on)
