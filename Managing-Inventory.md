@@ -28,9 +28,7 @@ There are a lot of [inventory items](https://github.com/GDFauxtrot/ChaosConducto
 
 # Adding New Inventory Items
 
-(**NOTE:** This feature is **NOT AVAILABLE** yet!! I wrote this documentation ahead of time, as I intend for the behavior of custom inventory items to basically match the existing items, just so there's no extra steps involved in utilizing custom items alongside the built-in ones. If any extra steps get added, or something doesn't work the way I expect it to, this documentation will be updated!)
-
-The Ink variable "Inventory" is a set-in-stone collection of enumerated values, AKA a "List" in Ink. It is also inextricably tied to the game via variable and value checks, AssetBundle name matches, etc... somehow we would want to *extend* the Inventory list to include our own custom items, right? Well, using a bit of trickery from Chaos Conductor, we can actually do this and  *add* our own items to the Inventory list for use in-game!
+The Ink variable "Inventory" is a set-in-stone collection of enumerated values, AKA a "List" in Ink. It is also inextricably tied to the game via variable and value checks, AssetBundle name matches, etc... somehow we would want to *extend* the Inventory list to include our own custom items, right? Well, using a bit of trickery from Chaos Conductor, we can actually do this and *add* our own items to the Inventory list for use in-game!
 
 In order to create new Inventory items, there are two main areas to make your changes: in your custom story Ink, and in a special folder in your custom story.
 
@@ -77,6 +75,18 @@ From here, assigning images to custom inventory items is simple: create a folder
     2) Keep your art cropped in at most 80% of the canvas. **THIS IS CRUCIAL!** All in-game inventory items have some padding between the art and the border of the canvas, about 10% on each side. I recommend making some kind of guide square that is the same size as the image, but then shrunken down at most 80% of its original size in each direction.
   * "closeup.png" - The full-screen image shown when inspecting the item with the in-game Inspect (magnifying glass) button.
     1) This image CAN be omitted! If you don't make a "closeup.png" file, the original inventory item will be shown instead, but just larger on-screen. It's best to use this image as a way to show details of items, inspect the other side of it, and so on - get creative with it!
+
+If you followed along and created a "chilidog" and "ring" in your custom inventory, your customs folder should contain something like this:
+
+```
+Inventory\
+    chilidog\
+        image.png
+        closeup.png (OPTIONAL)
+    ring\
+        image.png
+        closeup.png (OPTIONAL)
+```
 
 With this, you should be done! You can now give your player custom inventory items with the ```getItem``` Ink function. If you wanted to give your player the Chili Dog described above:
 
