@@ -30,24 +30,64 @@ There are a lot of [inventory items](https://github.com/GDFauxtrot/ChaosConducto
 
 (**NOTE:** This feature is **NOT AVAILABLE** yet!! I wrote this documentation ahead of time, as I intend for the behavior of custom inventory items to basically match the existing items, just so there's no extra steps involved in utilizing custom items alongside the built-in ones. If any extra steps get added, or something doesn't work the way I expect it to, this documentation will be updated!)
 
-The Ink variable "Inventory" is a set-in-stone collection of enumerated values, AKA a "List" in Ink. It is also inextricably tied to the game via variable and value checks, AssetBundle name matches, etc... somehow we would want to *extend* the Inventory list to include our own custom items, right? Well, using a bit of Ink trickery (and some extra work from Chaos Conductor), we can actually *add* our own items to the Inventory list and use them in-game!
+The Ink variable "Inventory" is a set-in-stone collection of enumerated values, AKA a "List" in Ink. It is also inextricably tied to the game via variable and value checks, AssetBundle name matches, etc... somehow we would want to *extend* the Inventory list to include our own custom items, right? Well, using a bit of trickery from Chaos Conductor, we can actually do this and  *add* our own items to the Inventory list for use in-game!
 
-Taking a look at the definition for Inventory, there are 25 items the player can possibly hold. However, if we wish to, we could extend the definition of Inventory by adding entries at the end of the list! How do we do this?
+In order to create new Inventory items, there are two main areas to make your changes: in your custom story Ink, and in a special folder in your custom story.
 
-In order to do so, we'll first have to note that each Inventory item has a numbered value attached to them. So as long as we assign *any* number after 25 to your custom Inventory item, it'll be valid. Here is how you would create a new Inventory item named "chilidog", and another named "ring":
+In your custom story Ink, to kick off your new Inventory items you'll want to begin by creating a special list called ```CustomInventory```. I recommend doing this around the top of your custom story Ink, below your author/description/version/etc. tags and above your first story knot.
 
-```
-~ Inventory.chilidog = 26
-~ Inventory.ring = 27
-```
+The names of the inventory items you'll be providing in ```CustomInventory``` will be with no punctuation, capitalization or spaces. Essentially, treat them like variable names or code words!
 
-By putting this at the top of your Ink after the ```INCLUDE Conductor-Core.Ink``` line, you will be effectively extending the definition of Inventory with your own new item! Note that "chilidog" contains a value of 26 and "ring" is 27, which should not conflict with the original Inventory items as the list ends at 25. Hell, we could assign "chilidog" to 99999 and it would still be okay! (My recommendation, however -- stick to counting up from 26).
-
-From here, assigning images to custom inventory items is simple: create a folder called "Items" in your custom story folder, and place your inventory item PNG images in there with a file name that *exactly matches* the name in Ink (minus the "Inventory." part)! Following up with the example above, I'd place the following files into my "Items" folder:
+Additionally, you'll be specifying your items' names and descriptions with special tags in the following format:
 
 ```
-chilidog.png
-ring.png
+customitem_[inventory item name]_name: [Full Inventory Item Name]
+customitem_[inventory item name]_description: [Full Inventory Item Description (keep it relatively short!)]
 ```
 
-As for the size of the file - you'll want to stick to square PNG files, with a resolution of 256x256 pixels. Different sized images may appear squashed & stretched, or too big/small!
+So, for an example where I wish to add two new inventory items to the game, a Chili Dog and a Ring:
+
+```
+INCLUDE Conductor-Core.ink
+
+# title: My First Story
+# author: gdfauxtrot
+...
+# modstart: Scene_StoryStart
+
+
+LIST CustomInventory = chilidog, ring
+
+# customitem_chilidog_name: Chili Dog
+# customitem_aaaa_description: A tasty treat! Hey, didn't Sonic want one?
+
+# customitem_ring_name: Ring
+# customitem_ring_description: Everyone seems to carry at least one!
+
+
+=== Scene_StoryStart ===
+...
+```
+
+In the example above, you can see two inventory entries in ```CustomInventory```: "chilidog" and "ring". These inventory names will be what you use to refer to them when adding or removing from the player. There are also two tags for each inventory item that specify their in-game name and a short description. Neat!
+
+From here, assigning images to custom inventory items is simple: create a folder called "Inventory" in your custom story folder, and in there, create a folder with the same name as the inventory item. From there, each folder should contain at least one image, and a second optional image:
+  * "image.png" - Your main inventory item image. It can be of any size, but there are a few important things to note:
+    1) Keep the aspect ratio relatively square. You can make your canvas mostly transparent and have any shaped object inside the canvas, as long as the final image maintains that square-ish size.
+    2) Keep your art cropped in at most 80% of the canvas. **THIS IS CRUCIAL!** All in-game inventory items have some padding between the art and the border of the canvas, about 10% on each side. I recommend making some kind of guide square that is the same size as the image, but then shrunken down at most 80% of its original size in each direction.
+  * "closeup.png" - The full-screen image shown when inspecting the item with the in-game Inspect (magnifying glass) button.
+    1) This image CAN be omitted! If you don't make a "closeup.png" file, the original inventory item will be shown instead, but just larger on-screen. It's best to use this image as a way to show details of items, inspect the other side of it, and so on - get creative with it!
+
+With this, you should be done! You can now give your player custom inventory items with the ```getItem``` Ink function. If you wanted to give your player the Chili Dog described above:
+
+```
+~ getItem(chilidog)
+```
+
+...and if you wanted to take it away:
+
+```
+~ removeItem(chilidog)
+```
+
+One last thing to note: Inventory items do not have a quantity! You can either carry something, or not. If you wanted to signify carrying multiple of an item, you will have to be really creative in Ink and create custom inventory items that represent quantities of an item, and carefully manage how to add and subtract those items. (I would recommend tracking a variable for quantity of an item, and creating a function to "update" the quantity item: if player has 1 rock, give them "rock". if player has 2 rocks, remove all rocks and give them "2rocks". if player has 3 rocks, remove all rocks and give them "3rocks"... and so on)
