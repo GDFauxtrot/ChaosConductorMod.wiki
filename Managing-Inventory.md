@@ -71,10 +71,10 @@ In the example above, you can see two inventory entries in ```CustomInventory```
 
 From here, assigning images to custom inventory items is simple: create a folder called "Inventory" in your custom story folder, and in there, create a folder with the same name as the inventory item. From there, each folder should contain at least one image, and a second optional image:
   * "image.png" - Your main inventory item image. It can be of any size, but there are a few important things to note:
-    1) Keep the aspect ratio relatively square. You can make your canvas mostly transparent and have any shaped object inside the canvas, as long as the final image maintains that square-ish size.
-    2) Keep your art cropped in at most 80% of the canvas. **THIS IS CRUCIAL!** All in-game inventory items have some padding between the art and the border of the canvas, about 10% on each side. I recommend making some kind of guide square that is the same size as the image, but then shrunken down at most 80% of its original size in each direction.
+    1) **Keep the aspect ratio relatively square.** You can make your canvas mostly transparent and have any shaped object inside the canvas, as long as the final image maintains that square-ish size.
+    2) **Keep your art cropped in at most 80% of the canvas.** *THIS IS CRUCIAL!* All in-game inventory items have some padding between the art and the border of the canvas, about 10% on each side. I recommend making some kind of guide square that is the same size as the image, but then shrunken down at most 80% of its original size in each direction.
   * "closeup.png" - The full-screen image shown when inspecting the item with the in-game Inspect (magnifying glass) button.
-    1) This image CAN be omitted! If you don't make a "closeup.png" file, the original inventory item will be shown instead, but just larger on-screen. It's best to use this image as a way to show details of items, inspect the other side of it, and so on - get creative with it!
+    1) **This image CAN be omitted!** If you don't make a "closeup.png" file, the original inventory item will be shown instead, but just larger on-screen. It's best to use this image as a way to show details of items, inspect the other side of it, and so on - get creative with it!
 
 If you followed along and created a "chilidog" and "ring" in your custom inventory, your customs folder should contain something like this:
 
@@ -100,4 +100,4 @@ With this, you should be done! You can now give your player custom inventory ite
 ~ removeItem(chilidog)
 ```
 
-One last thing to note: Inventory items do not have a quantity! You can either carry something, or not. If you wanted to signify carrying multiple of an item, you will have to be really creative in Ink and create custom inventory items that represent quantities of an item, and carefully manage how to add and subtract those items. (I would recommend tracking a variable for quantity of an item, and creating a function to "update" the quantity item: if player has 1 rock, give them "rock". if player has 2 rocks, remove all rocks and give them "2rocks". if player has 3 rocks, remove all rocks and give them "3rocks"... and so on)
+One last thing to note: *Inventory items do not have a quantity!* You can either carry something, or not. If you wanted to signify carrying multiple of an item, you will have to be really creative in Ink and create custom inventory items that represent quantities of an item, and carefully manage how to add and subtract those items. (I would recommend tracking a variable for quantity of an item, and creating a function to "update" the quantity item: if player has 1 rock, give them "rock". if player has 2 rocks, remove all rocks and give them "2rocks". if player has 3 rocks, remove all rocks and give them "3rocks"... and so on)
