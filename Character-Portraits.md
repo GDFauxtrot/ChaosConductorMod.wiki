@@ -4,7 +4,7 @@ This is a comprehensive list of character names and expressions in the game. All
 
 Character                       |
 --------------------------------|
-[Amy](#Amy)                     |
+[Amy](#Amy)                     | 
 [(Train) Arm](<#Train-Arm>)     |
 [Blaze](#Blaze)                 |
 [Conductor](#Conductor)         |
@@ -25,7 +25,7 @@ Character                       |
 
 Expression Name   | Preview
 ------------------|---------
-angry             |
+angry             | ![amy_angry](https://github.com/GDFauxtrot/ChaosConductorMod/raw/main/WIKI/portraits/amy_angry.png)
 confident         |
 confused          |
 default           |
